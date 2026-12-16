@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Runtime output (logs / evidence / screenshots)
+logs/
+evidence/
+dev_tests/artifacts/
+analysis_ui.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,32 @@
+{
+  "pos_132652.jpg": {
+    "label": "hook_visible",
+    "note": "鱼钩图标在浮标上方，位置随浮标浮动",
+    "source_hwnd": "0x80C4E",
+    "source_run": "13:26:52"
+  },
+  "pos_132702.jpg": {
+    "label": "hook_visible",
+    "note": "手动保存；鱼钩图标可见",
+    "source_hwnd": "0x80C4E",
+    "source_run": "13:27:02"
+  },
+  "neg_132102.jpg": {
+    "label": "no_hook",
+    "note": "陆地场景，无钓鱼提示",
+    "source_hwnd": "0x80C4E",
+    "source_run": "13:21:02"
+  },
+  "neg_132418.jpg": {
+    "label": "no_hook",
+    "note": "水边钓鱼场景等待中，有黄色玩家标记，无鱼钩",
+    "source_hwnd": "0x80C4E",
+    "source_run": "13:24:18"
+  },
+  "neg_132603.jpg": {
+    "label": "no_hook",
+    "note": "水边钓鱼场景等待中，有黄色玩家标记，无鱼钩",
+    "source_hwnd": "0x80C4E",
+    "source_run": "13:26:03"
+  }
+}
